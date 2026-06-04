@@ -1,0 +1,11 @@
+node_modules
+.claude
+scripts
+seeds
+prisma/dev.db
+prisma/dev.db-journal
+*.md
+.gitignore
+AGENTS.md
+FOR_CODEX.md
+README.md

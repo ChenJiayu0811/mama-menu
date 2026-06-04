@@ -1,0 +1,1108 @@
+[
+  {
+    "id": "cmpybog2g000ftqboufdannk4",
+    "name": "糖醋排骨",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/tangcupaigu.jpg",
+    "description": "糖醋排骨。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T17:10:34.841Z",
+    "updatedAt": "2026-06-03T19:04:49.727Z",
+    "ingredients": [
+      {
+        "name": "生抽",
+        "amount": "1勺",
+        "unit": "勺"
+      },
+      {
+        "name": "醋",
+        "amount": "3勺",
+        "unit": "勺"
+      },
+      {
+        "name": "排骨",
+        "amount": "500g",
+        "unit": "g"
+      },
+      {
+        "name": "糖",
+        "amount": "2勺",
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "id": "cmpybogod0027tqbovevesm68",
+    "name": "皮蛋豆腐",
+    "category": "COLD_DISH",
+    "imageUrl": "/images/dishes/pidandoufu.jpg",
+    "description": "皮蛋豆腐。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T17:10:35.629Z",
+    "updatedAt": "2026-06-03T19:04:49.863Z",
+    "ingredients": [
+      {
+        "name": "生抽",
+        "amount": "1勺",
+        "unit": "勺"
+      },
+      {
+        "name": "葱花",
+        "amount": "适量",
+        "unit": "份"
+      },
+      {
+        "name": "皮蛋",
+        "amount": "2个",
+        "unit": "个"
+      },
+      {
+        "name": "内酯豆腐",
+        "amount": "1盒",
+        "unit": "份"
+      }
+    ]
+  },
+  {
+    "id": "cmpyfrcz70000tqgsf9riyt0p",
+    "name": "红烧猪蹄",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/hongshaozhuti.jpg",
+    "description": "红烧猪蹄。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.267Z",
+    "updatedAt": "2026-06-03T19:04:49.267Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrczj0001tqgs56j5y64z",
+    "name": "三鲜皮肚面",
+    "category": "STAPLE",
+    "imageUrl": "/images/dishes/sanxianpidumian.jpg",
+    "description": "三鲜皮肚面。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.280Z",
+    "updatedAt": "2026-06-03T19:04:49.280Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrczv0002tqgswskrc5ps",
+    "name": "酸笋炒牛肉",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/suansunchaoniurou.jpg",
+    "description": "酸笋炒牛肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.291Z",
+    "updatedAt": "2026-06-03T19:04:49.291Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd050003tqgsb9f4lfll",
+    "name": "酸辣牛肚",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/suanlaniudu.jpg",
+    "description": "酸辣牛肚。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.302Z",
+    "updatedAt": "2026-06-03T19:04:49.302Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd0i0004tqgs8npfevv2",
+    "name": "土豆丝炒牛肉",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/tudousichaoniurou.jpg",
+    "description": "土豆丝炒牛肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.314Z",
+    "updatedAt": "2026-06-03T19:04:49.314Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd0w0005tqgssqijg4ck",
+    "name": "红烧牛排骨",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/hongshaoniupaigu.jpg",
+    "description": "红烧牛排骨。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.329Z",
+    "updatedAt": "2026-06-03T19:04:49.329Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd190006tqgsqiojpvqj",
+    "name": "萝卜丝炖排骨",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/luobosidunpaigu.jpg",
+    "description": "萝卜丝炖排骨。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.341Z",
+    "updatedAt": "2026-06-03T19:04:49.341Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd1n0007tqgsmb7beseu",
+    "name": "酸菜肉丝",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/suancairousi.jpg",
+    "description": "酸菜肉丝。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.356Z",
+    "updatedAt": "2026-06-03T19:04:49.356Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd250008tqgs46d4cj7s",
+    "name": "香辣鱼块",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/xianglayukuai.jpg",
+    "description": "香辣鱼块。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.373Z",
+    "updatedAt": "2026-06-03T19:04:49.373Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd2i0009tqgsfd686qle",
+    "name": "火爆鳝丝",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/huobaoshansi.jpg",
+    "description": "火爆鳝丝。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.387Z",
+    "updatedAt": "2026-06-03T19:04:49.387Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd2t000atqgs418iy1jf",
+    "name": "鸭三件",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/yasanjian.jpg",
+    "description": "鸭三件。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.397Z",
+    "updatedAt": "2026-06-03T19:04:49.397Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd33000btqgsrg6nr6xx",
+    "name": "香辣烤鱼",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/xianglakaoyu.jpg",
+    "description": "香辣烤鱼。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.407Z",
+    "updatedAt": "2026-06-03T19:04:49.407Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd3c000ctqgs5cvuk8cj",
+    "name": "莲藕炒肉",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/lianouchaorou.jpg",
+    "description": "莲藕炒肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.416Z",
+    "updatedAt": "2026-06-03T19:04:49.416Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd3t000dtqgsxprkbd3s",
+    "name": "荷塘小炒",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/hetangxiaochao.jpg",
+    "description": "荷塘小炒。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": true,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.433Z",
+    "updatedAt": "2026-06-03T19:04:49.433Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd4f000etqgsvz8jbitj",
+    "name": "蒜苔炒鱿鱼",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/suantaichaoyouyu.jpg",
+    "description": "蒜苔炒鱿鱼。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.455Z",
+    "updatedAt": "2026-06-03T19:04:49.455Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd4r000ftqgs7r6a99sc",
+    "name": "青椒炒茄子",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/qingjiaochaoqiezi.jpg",
+    "description": "青椒炒茄子。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": true,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.468Z",
+    "updatedAt": "2026-06-03T19:04:49.468Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd55000gtqgstfhdpzhp",
+    "name": "虾仁蒸蛋",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/xiarenzhengdan.jpg",
+    "description": "虾仁蒸蛋。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.481Z",
+    "updatedAt": "2026-06-03T19:04:49.481Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd5i000htqgsdc06uyfv",
+    "name": "青椒炒牛肉",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/qingjiaochaoniurou.jpg",
+    "description": "青椒炒牛肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.494Z",
+    "updatedAt": "2026-06-03T19:04:49.494Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd5t000itqgspoiei3d3",
+    "name": "素炒南瓜",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/suchaonangua.jpg",
+    "description": "素炒南瓜。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": true,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.505Z",
+    "updatedAt": "2026-06-03T19:04:49.505Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd64000jtqgsrppq7jah",
+    "name": "麻辣香锅",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/malaxiangguo.jpg",
+    "description": "麻辣香锅。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.516Z",
+    "updatedAt": "2026-06-03T19:04:49.516Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd6f000ktqgszvaybjl3",
+    "name": "芋头蒸排骨",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/yutouzhengpaigu.jpg",
+    "description": "芋头蒸排骨。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.527Z",
+    "updatedAt": "2026-06-03T19:04:49.527Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd6n000ltqgsd2nzjqar",
+    "name": "辣椒炒酱干",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/lajiaochaojianggan.jpg",
+    "description": "辣椒炒酱干。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.536Z",
+    "updatedAt": "2026-06-03T19:04:49.536Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd6z000mtqgscj7k1erc",
+    "name": "空心菜梗炒小鱼干",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/kongxincaigengchaoxiaoyugan.jpg",
+    "description": "空心菜梗炒小鱼干。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.547Z",
+    "updatedAt": "2026-06-03T19:04:49.547Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd7a000ntqgsmlipjzzp",
+    "name": "番茄土豆炖牛腩",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/fanqietudoudunniunan.jpg",
+    "description": "番茄土豆炖牛腩。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.558Z",
+    "updatedAt": "2026-06-03T19:04:49.558Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd7k000otqgs45jbau3p",
+    "name": "梅干菜炒辣椒",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/meigancaichaolajiao.jpg",
+    "description": "梅干菜炒辣椒。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": true,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.569Z",
+    "updatedAt": "2026-06-03T19:04:49.569Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd7t000ptqgs665gsy9u",
+    "name": "油豆腐炒肉",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/youdoufuchaorou.jpg",
+    "description": "油豆腐炒肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.578Z",
+    "updatedAt": "2026-06-03T19:04:49.578Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd85000qtqgs7a80n3rc",
+    "name": "莴笋炒牛肉",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/wosunchaoniurou.jpg",
+    "description": "莴笋炒牛肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.590Z",
+    "updatedAt": "2026-06-03T19:04:49.590Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd8f000rtqgsezf6as0u",
+    "name": "莴笋胡萝卜炒排骨",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/wosunhuluobochaopaigu.jpg",
+    "description": "莴笋胡萝卜炒排骨。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.599Z",
+    "updatedAt": "2026-06-03T19:04:49.599Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd8o000stqgs7qlphen4",
+    "name": "干锅包菜",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/ganguobaocai.jpg",
+    "description": "干锅包菜。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": true,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.609Z",
+    "updatedAt": "2026-06-03T19:04:49.609Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd8z000ttqgs8yb2g7dy",
+    "name": "茄子烧豆角",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/qiezishaodoujiao.jpg",
+    "description": "茄子烧豆角。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": true,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.620Z",
+    "updatedAt": "2026-06-03T19:04:49.620Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd9a000utqgsgkkx7glb",
+    "name": "炒年糕",
+    "category": "STAPLE",
+    "imageUrl": "/images/dishes/chaoniangao.jpg",
+    "description": "炒年糕。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.631Z",
+    "updatedAt": "2026-06-03T19:04:49.631Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd9m000vtqgsp2bm13tg",
+    "name": "芋头鸡爪",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/yutoujizhua.jpg",
+    "description": "芋头鸡爪。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.643Z",
+    "updatedAt": "2026-06-03T19:04:49.643Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrd9y000wtqgsq4ehq7s1",
+    "name": "竹笋炒肉",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/zhusunchaorou.jpg",
+    "description": "竹笋炒肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.654Z",
+    "updatedAt": "2026-06-03T19:04:49.654Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdab000xtqgsravbdzn6",
+    "name": "芋头滑牛肉",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/yutouhuaniurou.jpg",
+    "description": "芋头滑牛肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.667Z",
+    "updatedAt": "2026-06-03T19:04:49.667Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdam000ytqgs0v9a9rnm",
+    "name": "梅干菜扣肉",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/meigancaikourou.jpg",
+    "description": "梅干菜扣肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.679Z",
+    "updatedAt": "2026-06-03T19:04:49.679Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdaz000ztqgsebt74mfq",
+    "name": "香酥鸡翅",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/xiangsujichi.jpg",
+    "description": "香酥鸡翅。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.691Z",
+    "updatedAt": "2026-06-03T19:04:49.691Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdba0010tqgsav1znk02",
+    "name": "干拌肉丸",
+    "category": "COLD_DISH",
+    "imageUrl": "/images/dishes/ganbanrouwan.jpg",
+    "description": "干拌肉丸。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.702Z",
+    "updatedAt": "2026-06-03T19:04:49.702Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdbn0011tqgsf7h1p4hb",
+    "name": "粉蒸肉",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/fenzhengrou.jpg",
+    "description": "粉蒸肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.715Z",
+    "updatedAt": "2026-06-03T19:04:49.715Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdcb0012tqgsu80q5lhj",
+    "name": "宁都肉丸",
+    "category": "SOUP",
+    "imageUrl": "/images/dishes/ningdurouwan.jpg",
+    "description": "宁都肉丸。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.739Z",
+    "updatedAt": "2026-06-03T19:04:49.739Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdcn0013tqgssujmrggv",
+    "name": "虾皮紫菜馄饨",
+    "category": "SOUP",
+    "imageUrl": "/images/dishes/xiapizicaihuntun.jpg",
+    "description": "虾皮紫菜馄饨。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.751Z",
+    "updatedAt": "2026-06-03T19:04:49.751Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdcw0014tqgsnlhwgs6h",
+    "name": "麻辣香锅（2）",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/malaxiangguo2.jpg",
+    "description": "麻辣香锅（2）。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.761Z",
+    "updatedAt": "2026-06-03T19:04:49.761Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdd60015tqgsmwr3svf4",
+    "name": "小炒黄牛肉",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/xiaochaohuangniurou.jpg",
+    "description": "小炒黄牛肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.770Z",
+    "updatedAt": "2026-06-03T19:04:49.770Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrddg0016tqgsqk7e86br",
+    "name": "香辣金钱蛋",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/xianglajinqiandan.jpg",
+    "description": "香辣金钱蛋。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.780Z",
+    "updatedAt": "2026-06-03T19:04:49.780Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrddq0017tqgsax4osex7",
+    "name": "凉拌海带",
+    "category": "COLD_DISH",
+    "imageUrl": "/images/dishes/liangbanhaidai.jpg",
+    "description": "凉拌海带。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": true,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.791Z",
+    "updatedAt": "2026-06-03T19:04:49.791Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrde10018tqgsuvzbob1k",
+    "name": "白菜梗炒肉丸片",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/baicaigengchaorouwanpian.jpg",
+    "description": "白菜梗炒肉丸片。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.802Z",
+    "updatedAt": "2026-06-03T19:04:49.802Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdeb0019tqgs0d93sunx",
+    "name": "水煮鱼",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/shuizhuyu.jpg",
+    "description": "水煮鱼。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.811Z",
+    "updatedAt": "2026-06-03T19:04:49.811Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrden001atqgs244u0udl",
+    "name": "凉拌卤牛肉",
+    "category": "COLD_DISH",
+    "imageUrl": "/images/dishes/liangbanluniurou.jpg",
+    "description": "凉拌卤牛肉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.823Z",
+    "updatedAt": "2026-06-03T19:04:49.823Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdew001btqgskx89p5ah",
+    "name": "香辣牛蛙",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/xianglaniuwa.jpg",
+    "description": "香辣牛蛙。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.833Z",
+    "updatedAt": "2026-06-03T19:04:49.833Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdf6001ctqgsabbhtunt",
+    "name": "蒸松圆",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/zhengsongyuan.jpg",
+    "description": "蒸松圆。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.843Z",
+    "updatedAt": "2026-06-03T19:04:49.843Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdfh001dtqgsln8xrvlk",
+    "name": "炒粉",
+    "category": "STAPLE",
+    "imageUrl": "/images/dishes/chaofen.jpg",
+    "description": "炒粉。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.853Z",
+    "updatedAt": "2026-06-03T19:04:49.853Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdg0001etqgsda2x3gt5",
+    "name": "玻璃豆腐",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/bolidoufu.jpg",
+    "description": "玻璃豆腐。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": true,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.872Z",
+    "updatedAt": "2026-06-03T19:04:49.872Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdg8001ftqgs5k9fvbnx",
+    "name": "猪耳朵炒榨菜",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/zhuerduochaozhacai.jpg",
+    "description": "猪耳朵炒榨菜。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.881Z",
+    "updatedAt": "2026-06-03T19:04:49.881Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdgi001gtqgszye9mlw1",
+    "name": "梅干菜烧鸡爪",
+    "category": "STEW",
+    "imageUrl": "/images/dishes/meigancaishaojizhua.jpg",
+    "description": "梅干菜烧鸡爪。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": true,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.891Z",
+    "updatedAt": "2026-06-03T19:04:49.891Z",
+    "ingredients": []
+  },
+  {
+    "id": "cmpyfrdgw001htqgs2t0u7gwi",
+    "name": "西红柿炒蛋",
+    "category": "STIR_FRY",
+    "imageUrl": "/images/dishes/xihongshichaoji.jpg",
+    "description": "西红柿炒蛋。根据菜品照片导入。",
+    "difficulty": 2,
+    "cookTime": null,
+    "isSpicy": false,
+    "isVeg": false,
+    "isFavorite": false,
+    "tags": [
+      "照片菜单"
+    ],
+    "rating": null,
+    "createdAt": "2026-06-03T19:04:49.904Z",
+    "updatedAt": "2026-06-03T19:04:49.904Z",
+    "ingredients": []
+  }
+]
